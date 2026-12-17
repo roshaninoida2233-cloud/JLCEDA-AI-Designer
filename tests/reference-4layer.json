@@ -1,0 +1,36 @@
+{
+  "order": "logical_only",
+  "copper": [
+    {
+      "id": 1,
+      "pours": {
+        "GND": 1
+      },
+      "lines": 1965
+    },
+    {
+      "id": 15,
+      "pours": {
+        "GND": 1
+      },
+      "lines": 0
+    },
+    {
+      "id": 16,
+      "pours": {
+        "5V": 1
+      },
+      "lines": 0
+    },
+    {
+      "id": 2,
+      "pours": {
+        "GND": 1
+      },
+      "lines": 510
+    }
+  ],
+  "components": 295,
+  "vias": 380,
+  "drc": "NOT_RUN"
+}
