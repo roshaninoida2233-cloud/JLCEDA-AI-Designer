@@ -1,0 +1,4 @@
+interface:
+  display_name: "嘉立创 EDA 全栈设计助手 (V5.1)"
+  short_description: "规划两层、四层和六层 PCB，生成嘉立创 EDA 工程脚本并核查连线和叠层"
+  default_prompt: "使用 $jlceda-design 先核实本机嘉立创专业版 CLI 环境与工程目录，按 V5.1 规范确认目标阶段后生成或检查可编辑原理图与 PCB。"
