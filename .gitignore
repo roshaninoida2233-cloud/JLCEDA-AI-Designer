@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+.env*
+build/
+evidence_logs/
+*.eprj3/
+*.zip
+.venv/
